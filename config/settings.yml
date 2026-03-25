@@ -1,0 +1,8 @@
+plugins:
+  autoresponder_enabled:
+    default: false
+    client: true
+  autoresponder_topic_id:
+    type: integer
+    default: 0
+    description: "Topic ID containing autoresponder rules. Set to 0 to disable."
